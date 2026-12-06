@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090b12">
+  <meta name="description" content="Chat with Dead Pixel AI, the assistant from Dead Pixel International.">
+  <title>Dead Pixel AI</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar">
+      <a class="brand" href="/" aria-label="Dead Pixel AI home">
+        <span class="brand-mark" aria-hidden="true"><span></span></span>
+        <span>DEAD PIXEL <b>AI</b></span>
+      </a>
+      <span class="status"><i aria-hidden="true"></i> AI ASSISTANT</span>
+    </header>
+
+    <section class="chat-card" aria-label="Chat with Dead Pixel AI">
+      <div class="intro">
+        <div class="avatar" aria-hidden="true">DP<span>✳</span></div>
+        <p class="eyebrow">DEAD PIXEL INTERNATIONAL</p>
+        <h1>A little less ordinary.</h1>
+        <p class="subtitle">I'm Dead Pixel AI. Ask me a question, explore an idea, or just say hello.</p>
+      </div>
+
+      <div id="messages" class="messages" role="log" aria-live="polite" aria-relevant="additions text">
+        <article class="message assistant-message">
+          <div class="message-avatar" aria-hidden="true">DP</div>
+          <div class="bubble">Hey! I'm Dead Pixel AI. What can I help you with?</div>
+        </article>
+      </div>
+
+      <div id="error" class="error" role="alert" hidden></div>
+      <form id="chat-form" class="composer">
+        <label class="sr-only" for="prompt">Message Dead Pixel AI</label>
+        <textarea id="prompt" name="prompt" rows="1" maxlength="4000" placeholder="Message Dead Pixel AI…" required></textarea>
+        <button id="send" type="submit" aria-label="Send message">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12 20 4l-5 16-3-7-8-1Zm8 1 8-9"/></svg>
+        </button>
+      </form>
+      <p class="fine-print">AI can make mistakes. Don’t share sensitive personal information.</p>
+    </section>
+    <footer>MADE WITH CURIOSITY <span aria-hidden="true">✳</span> DEAD PIXEL INTERNATIONAL</footer>
+  </main>
+</body>
+</html>
